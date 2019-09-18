@@ -1,8 +1,10 @@
 = devon4ng
 
-include::architecture[leveloffset=1]
+== Architecture
 
-include::meta-architecture[leveloffset=1]
+include::architecture[leveloffset=2]
+
+include::meta-architecture[leveloffset=2]
 
 == Layers
 
